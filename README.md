@@ -3,7 +3,7 @@
 Offline Bangladesh geography, place names and postal codes in Bangla and English. The Go module embeds the six original data files from [bd-geo-info 5.3.2 for npm](https://www.npmjs.com/package/bd-geo-info/v/5.3.2). It supports Go 1.26 and later.
 
 ```sh
-go get github.com/iamtashanto/bd-geo-info-go@v1.0.0
+go get github.com/iamtashanto/bd-geo-info-go@latest
 ```
 
 ```go
@@ -39,6 +39,8 @@ func main() {
 | `GetPlaces` | Find villages, towns, markets, islands, beaches and areas by name, kind or parent area. |
 | `FormatAddress`, `ValidateAddress`, `ValidatePostCode` | Format and validate addresses and postcodes. Use administrative IDs when formatting. |
 | `DistanceBetween`, `FindNearestLocation` | Calculate kilometers or find the nearest district or division. |
+
+[Official packages and examples](https://bdgeoinfo.tashanto.com/packages) · [Data and downloads](https://bdgeoinfo.tashanto.com/data)
 
 ## Data and attribution
 
