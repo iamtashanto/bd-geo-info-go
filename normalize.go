@@ -25,6 +25,10 @@ func NormalizeLocationQuery(value string) string {
 func alias(value string) string {
 	normalized := NormalizeLocationQuery(value)
 	switch normalized {
+	case "bhully":
+		return "bhulli"
+	case "ভুল্লী":
+		return "ভূল্লী"
 	case "barishal":
 		return "barisal"
 	case "chittagong", "chattogram":

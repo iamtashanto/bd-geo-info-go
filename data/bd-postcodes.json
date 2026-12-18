@@ -179,13 +179,13 @@
             "division_id": "3",
             "district_id": "47",
             "upazila": "Kalabagan (Old New market)",
-            "postOffice": "Kalabagan",
+            "postOffice": "New Market TSO",
             "postCode": "1205"
         },
         {
             "division_id": "3",
             "district_id": "47",
-            "upazila": "Palton",
+            "upazila": "Paltan",
             "postOffice": "Dhaka GPO",
             "postCode": "1000"
         },
@@ -564,7 +564,7 @@
             "division_id": "3",
             "district_id": "41",
             "upazila": "Sripur",
-            "postOffice": "Tengra",
+            "postOffice": "Sreepur",
             "postCode": "1740"
         },
         {
@@ -1948,9 +1948,9 @@
         },
         {
             "division_id": "5",
-            "district_id": "61",
-            "upazila": "Bakshigonj",
-            "postOffice": "Bakshigonj",
+            "district_id": "63",
+            "upazila": "Bakshiganj",
+            "postOffice": "Bakshiganj",
             "postCode": "2140"
         },
         {
@@ -2325,22 +2325,22 @@
             "postCode": "2440"
         },
         {
-            "division_id": "5",
-            "district_id": "64",
+            "division_id": "8",
+            "district_id": "39",
             "upazila": "Dharmapasha",
             "postOffice": "Dharampasha",
             "postCode": "2450"
         },
         {
             "division_id": "5",
-            "district_id": "64",
+            "district_id": "62",
             "upazila": "Dhobaura",
             "postOffice": "Dhobaura",
             "postCode": "2416"
         },
         {
             "division_id": "5",
-            "district_id": "64",
+            "district_id": "62",
             "upazila": "Dhobaura",
             "postOffice": "Sakoai",
             "postCode": "2417"
@@ -2381,10 +2381,10 @@
             "postCode": "2490"
         },
         {
-            "division_id": "5",
-            "district_id": "64",
-            "upazila": "Moddhynagar",
-            "postOffice": "Moddoynagar",
+            "division_id": "8",
+            "district_id": "39",
+            "upazila": "Madhyanagar",
+            "postOffice": "Madhyanagar",
             "postCode": "2456"
         },
         {
@@ -3791,7 +3791,7 @@
             "division_id": "2",
             "district_id": "6",
             "upazila": "Shahrasti",
-            "postOffice": "UNKILA",
+            "postOffice": "Shahrasti UPO",
             "postCode": "3620"
         },
         {
@@ -9267,6 +9267,223 @@
             "upazila": "Taala",
             "postOffice": "Taala",
             "postCode": "9420"
+        },
+        {
+            "division_id": "3",
+            "district_id": "47",
+            "upazila": "Uttara",
+            "postOffice": "Uttara Model Town TSO",
+            "postCode": "1230"
+        },
+        {
+            "division_id": "3",
+            "district_id": "47",
+            "upazila": "Jatrabari",
+            "postOffice": "Dhania TSO",
+            "postCode": "1232"
+        },
+        {
+            "division_id": "3",
+            "district_id": "47",
+            "upazila": "Joypara",
+            "postOffice": "Joypara",
+            "postCode": "1330"
+        },
+        {
+            "division_id": "3",
+            "district_id": "48",
+            "upazila": "Lohajong",
+            "postOffice": "Gouragonj",
+            "postCode": "1334"
+        },
+        {
+            "division_id": "3",
+            "district_id": "47",
+            "upazila": "Dhamrai",
+            "postOffice": "Kamalpur",
+            "postCode": "1351"
+        },
+        {
+            "division_id": "3",
+            "district_id": "47",
+            "upazila": "Demra",
+            "postOffice": "Demra",
+            "postCode": "1360"
+        },
+        {
+            "division_id": "3",
+            "district_id": "47",
+            "upazila": "Demra",
+            "postOffice": "Sarulia",
+            "postCode": "1361"
+        },
+        {
+            "division_id": "3",
+            "district_id": "47",
+            "upazila": "Demra",
+            "postOffice": "Matuail",
+            "postCode": "1362"
+        },
+        {
+            "division_id": "3",
+            "district_id": "43",
+            "upazila": "Siddirganj",
+            "postOffice": "Siddirganj",
+            "postCode": "1430"
+        },
+        {
+            "division_id": "3",
+            "district_id": "43",
+            "upazila": "Baidder Bazar",
+            "postOffice": "Baidder Bazar",
+            "postCode": "1440"
+        },
+        {
+            "division_id": "3",
+            "district_id": "48",
+            "upazila": "Tangibari",
+            "postOffice": "Tangibari",
+            "postCode": "1520"
+        },
+        {
+            "division_id": "3",
+            "district_id": "40",
+            "upazila": "Shibpur",
+            "postOffice": "Shibpur",
+            "postCode": "1620"
+        },
+        {
+            "division_id": "3",
+            "district_id": "41",
+            "upazila": "Sripur",
+            "postOffice": "Rajendrapur Cantonment",
+            "postCode": "1742"
+        },
+        {
+            "division_id": "3",
+            "district_id": "46",
+            "upazila": "Singair",
+            "postOffice": "Singair",
+            "postCode": "1820"
+        },
+        {
+            "division_id": "5",
+            "district_id": "63",
+            "upazila": "Dewangonj",
+            "postOffice": "Dewangonj S. Mills",
+            "postCode": "2031"
+        },
+        {
+            "division_id": "3",
+            "district_id": "45",
+            "upazila": "Tarial",
+            "postOffice": "Tarial",
+            "postCode": "2316"
+        },
+        {
+            "division_id": "5",
+            "district_id": "64",
+            "upazila": "Purbadhola",
+            "postOffice": "Shamgonj",
+            "postCode": "2411"
+        },
+        {
+            "division_id": "7",
+            "district_id": "53",
+            "upazila": "Chotto Dab",
+            "postOffice": "Chotto Dab",
+            "postCode": "5040"
+        },
+        {
+            "division_id": "7",
+            "district_id": "60",
+            "upazila": "Rajarhat",
+            "postOffice": "Rajarhat",
+            "postCode": "5610"
+        },
+        {
+            "division_id": "3",
+            "district_id": "49",
+            "upazila": "Rajbari Sadar",
+            "postOffice": "Rajbari Sadar",
+            "postCode": "7700"
+        },
+        {
+            "division_id": "3",
+            "district_id": "52",
+            "upazila": "Shriangan",
+            "postOffice": "Shriangan",
+            "postCode": "7804"
+        },
+        {
+            "division_id": "3",
+            "district_id": "50",
+            "upazila": "Rajoir",
+            "postOffice": "Rajoir",
+            "postCode": "7910"
+        },
+        {
+            "division_id": "3",
+            "district_id": "42",
+            "upazila": "Shariatpur Sadar",
+            "postOffice": "Shariatpur Sadar",
+            "postCode": "8000"
+        },
+        {
+            "division_id": "3",
+            "district_id": "51",
+            "upazila": "Tungipara",
+            "postOffice": "Tungipara",
+            "postCode": "8120"
+        },
+        {
+            "division_id": "4",
+            "district_id": "21",
+            "upazila": "kalaroa",
+            "postOffice": "Murarikati",
+            "postCode": "9411"
+        },
+        {
+            "division_id": "3",
+            "district_id": "41",
+            "upazila": "Gazipur Sadar",
+            "postOffice": "Bangladesh Open University SO",
+            "postCode": "1705"
+        },
+        {
+            "division_id": "3",
+            "district_id": "41",
+            "upazila": "Gazipur Sadar",
+            "postOffice": "Gazipur Agricultural University SO",
+            "postCode": "1706"
+        },
+        {
+            "division_id": "3",
+            "district_id": "41",
+            "upazila": "Gazipur Sadar",
+            "postOffice": "DUET SO",
+            "postCode": "1707"
+        },
+        {
+            "division_id": "2",
+            "district_id": "1",
+            "upazila": "Comilla Sadar South",
+            "postOffice": "Comilla University SO",
+            "postCode": "3506"
+        },
+        {
+            "division_id": "2",
+            "district_id": "5",
+            "upazila": "Noakhali Sadar",
+            "postOffice": "Noakhali Science and Technology University SO",
+            "postCode": "3814"
+        },
+        {
+            "division_id": "2",
+            "district_id": "8",
+            "upazila": "Sitakunda",
+            "postOffice": "International Islamic University Chittagong SO",
+            "postCode": "4318"
         }
     ]
 }

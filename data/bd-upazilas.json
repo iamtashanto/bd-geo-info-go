@@ -96,7 +96,7 @@
             "district_id": "1",
             "name": "Sadarsouth",
             "bn_name": "সদর দক্ষিণ",
-            "url": "sadarsouth.comilla.gov.bd"
+            "url": "comillasadar.comilla.gov.bd"
         },
         {
             "id": "15",
@@ -124,7 +124,7 @@
             "district_id": "1",
             "name": "Bangra",
             "bn_name": "বাঙ্গরা",
-            "url": ""
+            "url": "bangara.cumilla.gov.bd"
         }
     ],
     "2": [
@@ -370,7 +370,7 @@
             "district_id": "5",
             "name": "Sonaimori",
             "bn_name": "সোনাইমুড়ী",
-            "url": "sonaimori.noakhali.gov.bd"
+            "url": "sonaimuri.noakhali.gov.bd"
         }
     ],
     "6": [
@@ -472,7 +472,7 @@
             "district_id": "7",
             "name": "Chandraganj",
             "bn_name": "চন্দ্রগঞ্জ",
-            "url": ""
+            "url": "chandraganj.lakshmipur.gov.bd"
         }
     ],
     "8": [
@@ -481,112 +481,112 @@
             "district_id": "8",
             "name": "Rangunia",
             "bn_name": "রাঙ্গুনিয়া",
-            "url": "rangunia.chittagong.gov.bd"
+            "url": "rangunia.chattogram.gov.bd"
         },
         {
             "id": "66",
             "district_id": "8",
             "name": "Sitakunda",
             "bn_name": "সীতাকুন্ড",
-            "url": "sitakunda.chittagong.gov.bd"
+            "url": "sitakunda.chattogram.gov.bd"
         },
         {
             "id": "67",
             "district_id": "8",
             "name": "Mirsharai",
             "bn_name": "মীরসরাই",
-            "url": "mirsharai.chittagong.gov.bd"
+            "url": "mirsharai.chattogram.gov.bd"
         },
         {
             "id": "68",
             "district_id": "8",
             "name": "Patiya",
             "bn_name": "পটিয়া",
-            "url": "patiya.chittagong.gov.bd"
+            "url": "patiya.chattogram.gov.bd"
         },
         {
             "id": "69",
             "district_id": "8",
             "name": "Sandwip",
             "bn_name": "সন্দ্বীপ",
-            "url": "sandwip.chittagong.gov.bd"
+            "url": "sandwip.chattogram.gov.bd"
         },
         {
             "id": "70",
             "district_id": "8",
             "name": "Banshkhali",
             "bn_name": "বাঁশখালী",
-            "url": "banshkhali.chittagong.gov.bd"
+            "url": "banshkhali.chattogram.gov.bd"
         },
         {
             "id": "71",
             "district_id": "8",
             "name": "Boalkhali",
             "bn_name": "বোয়ালখালী",
-            "url": "boalkhali.chittagong.gov.bd"
+            "url": "boalkhali.chattogram.gov.bd"
         },
         {
             "id": "72",
             "district_id": "8",
             "name": "Anwara",
             "bn_name": "আনোয়ারা",
-            "url": "anwara.chittagong.gov.bd"
+            "url": "anwara.chattogram.gov.bd"
         },
         {
             "id": "73",
             "district_id": "8",
             "name": "Chandanaish",
             "bn_name": "চন্দনাইশ",
-            "url": "chandanaish.chittagong.gov.bd"
+            "url": "chandanaish.chattogram.gov.bd"
         },
         {
             "id": "74",
             "district_id": "8",
             "name": "Satkania",
             "bn_name": "সাতকানিয়া",
-            "url": "satkania.chittagong.gov.bd"
+            "url": "satkania.chattogram.gov.bd"
         },
         {
             "id": "75",
             "district_id": "8",
             "name": "Lohagara",
             "bn_name": "লোহাগাড়া",
-            "url": "lohagara.chittagong.gov.bd"
+            "url": "lohagara.chattogram.gov.bd"
         },
         {
             "id": "76",
             "district_id": "8",
             "name": "Hathazari",
             "bn_name": "হাটহাজারী",
-            "url": "hathazari.chittagong.gov.bd"
+            "url": "hathazari.chattogram.gov.bd"
         },
         {
             "id": "77",
             "district_id": "8",
             "name": "Fatikchhari",
             "bn_name": "ফটিকছড়ি",
-            "url": "fatikchhari.chittagong.gov.bd"
+            "url": "fatikchhari.chattogram.gov.bd"
         },
         {
             "id": "78",
             "district_id": "8",
             "name": "Raozan",
             "bn_name": "রাউজান",
-            "url": "raozan.chittagong.gov.bd"
+            "url": "raozan.chattogram.gov.bd"
         },
         {
             "id": "79",
             "district_id": "8",
             "name": "Karnafuli",
             "bn_name": "কর্ণফুলী",
-            "url": "karnafuli.chittagong.gov.bd"
+            "url": "karnafuli.chattogram.gov.bd"
         },
         {
             "id": "501",
             "district_id": "8",
             "name": "Fatikchhari North",
             "bn_name": "ফটিকছড়ি উত্তর",
-            "url": ""
+            "url": "fatikchhariuttar.chattogram.gov.bd"
         },
         {
             "id": "554",
@@ -756,7 +756,7 @@
             "district_id": "9",
             "name": "Eidgaon",
             "bn_name": "ঈদগাঁও",
-            "url": ""
+            "url": "eidgaon.coxsbazar.gov.bd"
         },
         {
             "id": "496",
@@ -1102,7 +1102,7 @@
             "district_id": "14",
             "name": "Mokamtola",
             "bn_name": "মোকামতলা",
-            "url": ""
+            "url": "mokamtala.bogra.gov.bd"
         }
     ],
     "15": [
@@ -1318,7 +1318,7 @@
             "district_id": "17",
             "name": "Khetlal",
             "bn_name": "ক্ষেতলাল",
-            "url": "khetlal.joypurhat.gov.bd"
+            "url": "rajapur.jhalakathi.gov.bd"
         },
         {
             "id": "153",
@@ -1457,56 +1457,56 @@
             "district_id": "20",
             "name": "Manirampur",
             "bn_name": "মণিরামপুর",
-            "url": "manirampur.jessore.gov.bd"
+            "url": "manirampur.jashore.gov.bd"
         },
         {
             "id": "172",
             "district_id": "20",
             "name": "Abhaynagar",
             "bn_name": "অভয়নগর",
-            "url": "abhaynagar.jessore.gov.bd"
+            "url": "abhaynagar.jashore.gov.bd"
         },
         {
             "id": "173",
             "district_id": "20",
             "name": "Bagherpara",
             "bn_name": "বাঘারপাড়া",
-            "url": "bagherpara.jessore.gov.bd"
+            "url": "bagherpara.jashore.gov.bd"
         },
         {
             "id": "174",
             "district_id": "20",
             "name": "Chougachha",
             "bn_name": "চৌগাছা",
-            "url": "chougachha.jessore.gov.bd"
+            "url": "chougachha.jashore.gov.bd"
         },
         {
             "id": "175",
             "district_id": "20",
             "name": "Jhikargacha",
             "bn_name": "ঝিকরগাছা",
-            "url": "jhikargacha.jessore.gov.bd"
+            "url": "jhikargacha.jashore.gov.bd"
         },
         {
             "id": "176",
             "district_id": "20",
             "name": "Keshabpur",
             "bn_name": "কেশবপুর",
-            "url": "keshabpur.jessore.gov.bd"
+            "url": "keshabpur.jashore.gov.bd"
         },
         {
             "id": "177",
             "district_id": "20",
             "name": "Jessore Sadar",
             "bn_name": "যশোর সদর",
-            "url": "sadar.jessore.gov.bd"
+            "url": "sadar.jashore.gov.bd"
         },
         {
             "id": "178",
             "district_id": "20",
             "name": "Sharsha",
             "bn_name": "শার্শা",
-            "url": "sharsha.jessore.gov.bd"
+            "url": "sharsha.jashore.gov.bd"
         }
     ],
     "21": [
@@ -1663,7 +1663,7 @@
             "district_id": "25",
             "name": "Mirpur",
             "bn_name": "মিরপুর",
-            "url": "mirpurkushtia.kushtia.gov.bd"
+            "url": "mirpur.kushtia.gov.bd"
         },
         {
             "id": "200",
@@ -1765,7 +1765,7 @@
             "district_id": "27",
             "name": "Dakop",
             "bn_name": "দাকোপ",
-            "url": "dakop.khulna.gov.bd"
+            "url": "dacope.khulna.gov.bd"
         },
         {
             "id": "214",
@@ -2508,7 +2508,7 @@
             "district_id": "38",
             "name": "Shayestaganj",
             "bn_name": "শায়েস্তাগঞ্জ",
-            "url": ""
+            "url": "shayestaganj.habiganj.gov.bd"
         }
     ],
     "39": [
@@ -2524,7 +2524,7 @@
             "district_id": "39",
             "name": "South Sunamganj",
             "bn_name": "দক্ষিণ সুনামগঞ্জ",
-            "url": "southsunamganj.sunamganj.gov.bd"
+            "url": "shantiganj.sunamganj.gov.bd"
         },
         {
             "id": "302",
@@ -2594,7 +2594,7 @@
             "district_id": "39",
             "name": "Madhyanagar",
             "bn_name": "মধ্যনগর",
-            "url": ""
+            "url": "madhyanagar.sunamganj.gov.bd"
         }
     ],
     "40": [
@@ -3042,14 +3042,14 @@
             "district_id": "46",
             "name": "Doulatpur",
             "bn_name": "দৌলতপুর",
-            "url": "doulatpur.manikganj.gov.bd"
+            "url": "daulatpur.manikganj.gov.bd"
         },
         {
             "id": "364",
             "district_id": "46",
             "name": "Singiar",
             "bn_name": "সিংগাইর",
-            "url": "singiar.manikganj.gov.bd"
+            "url": "singair.manikganj.gov.bd"
         }
     ],
     "47": [
@@ -3554,7 +3554,7 @@
             "district_id": "50",
             "name": "Dasar",
             "bn_name": "ডাসার",
-            "url": ""
+            "url": "dasar.madaripur.gov.bd"
         }
     ],
     "51": [
@@ -3962,14 +3962,14 @@
             "district_id": "58",
             "name": "Ruhia",
             "bn_name": "রুহিয়া",
-            "url": ""
+            "url": "ruhia.thakurgaon.gov.bd"
         },
         {
             "id": "498",
             "district_id": "58",
-            "name": "Bhully",
-            "bn_name": "ভুল্লী",
-            "url": ""
+            "name": "Bhulli",
+            "bn_name": "ভূল্লী",
+            "url": "bhulli.thakurgaon.gov.bd"
         }
     ],
     "59": [
@@ -4271,7 +4271,7 @@
             "district_id": "62",
             "name": "South Gafargaon",
             "bn_name": "দক্ষিণ গফরগাঁও",
-            "url": ""
+            "url": "southgafargaon.mymensingh.gov.bd"
         }
     ],
     "63": [

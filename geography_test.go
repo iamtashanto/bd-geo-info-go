@@ -25,10 +25,10 @@ func TestHierarchy(t *testing.T) {
 			}
 		}
 	}
-	if len(divisions) != 8 || districts != 64 || upazilas != 610 || unions != 4540 {
+	if len(divisions) != 8 || districts != 64 || upazilas != 610 || unions != 4568 {
 		t.Fatalf("unexpected snapshot counts: %d %d %d %d", len(divisions), districts, upazilas, unions)
 	}
-	if got := len(geo.GetPostCodes(geo.PostCodeFilter{})); got != 1324 {
+	if got := len(geo.GetPostCodes(geo.PostCodeFilter{})); got != 1355 {
 		t.Fatalf("got %d postal office rows", got)
 	}
 	available := geo.GetDivisions()

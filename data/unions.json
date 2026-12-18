@@ -448,6 +448,13 @@
             "name": "Alkara",
             "bn_name": "আলকরা",
             "url": "alkaraup.comilla.gov.bd"
+        },
+        {
+            "id": "4560",
+            "upazilla_id": "5",
+            "name": "Ujirpur",
+            "bn_name": "উজিরপুর",
+            "url": "ujirpurup.comilla.gov.bd"
         }
     ],
     "6": [
@@ -555,6 +562,13 @@
             "name": "Baropara",
             "bn_name": "বারপাড়া",
             "url": "baroparaup2.comilla.gov.bd"
+        },
+        {
+            "id": "4547",
+            "upazilla_id": "6",
+            "name": "Maligaon",
+            "bn_name": "মালিগাঁও",
+            "url": "maligaonup.comilla.gov.bd"
         }
     ],
     "7": [
@@ -675,62 +689,6 @@
     ],
     "9": [
         {
-            "id": "95",
-            "upazilla_id": "9",
-            "name": "Sreekil",
-            "bn_name": "শ্রীকাইল",
-            "url": "sreekilup.comilla.gov.bd"
-        },
-        {
-            "id": "96",
-            "upazilla_id": "9",
-            "name": "Akubpur",
-            "bn_name": "আকুবপুর",
-            "url": "akubpurup.comilla.gov.bd"
-        },
-        {
-            "id": "97",
-            "upazilla_id": "9",
-            "name": "Andicot",
-            "bn_name": "আন্দিকোট",
-            "url": "andicotup.comilla.gov.bd"
-        },
-        {
-            "id": "98",
-            "upazilla_id": "9",
-            "name": "Purbadair (East)",
-            "bn_name": "পুর্বধৈইর (পুর্ব)",
-            "url": "purbadaireastup.comilla.gov.bd"
-        },
-        {
-            "id": "99",
-            "upazilla_id": "9",
-            "name": "Purbadair (West)",
-            "bn_name": "পুর্বধৈইর (পশ্চিম)",
-            "url": "purbadairwestup.comilla.gov.bd"
-        },
-        {
-            "id": "100",
-            "upazilla_id": "9",
-            "name": "Bangara (East)",
-            "bn_name": "বাঙ্গরা (পূর্ব)",
-            "url": "bangaraeastup.comilla.gov.bd"
-        },
-        {
-            "id": "101",
-            "upazilla_id": "9",
-            "name": "Bangara (West)",
-            "bn_name": "বাঙ্গরা (পশ্চিম)",
-            "url": "bangarawestup.comilla.gov.bd"
-        },
-        {
-            "id": "102",
-            "upazilla_id": "9",
-            "name": "Chapitala",
-            "bn_name": "চাপিতলা",
-            "url": "chapitalaup.comilla.gov.bd"
-        },
-        {
             "id": "103",
             "upazilla_id": "9",
             "name": "Camalla",
@@ -743,13 +701,6 @@
             "name": "Jatrapur",
             "bn_name": "যাত্রাপুর",
             "url": "jatrapurup.comilla.gov.bd"
-        },
-        {
-            "id": "105",
-            "upazilla_id": "9",
-            "name": "Ramachandrapur (North)",
-            "bn_name": "রামচন্দ্রপুর (উত্তর)",
-            "url": "ramachandrapurnorthup.comilla.gov.bd"
         },
         {
             "id": "106",
@@ -820,13 +771,6 @@
             "name": "Babutipara",
             "bn_name": "বাবুটিপাড়া",
             "url": "babutiparaup.comilla.gov.bd"
-        },
-        {
-            "id": "116",
-            "upazilla_id": "9",
-            "name": "Tanki",
-            "bn_name": "টনকী",
-            "url": "tankiup.comilla.gov.bd"
         }
     ],
     "10": [
@@ -913,6 +857,13 @@
             "name": "Satbaria",
             "bn_name": "সাতবাড়ীয়া",
             "url": "satbariaup.comilla.gov.bd"
+        },
+        {
+            "id": "4559",
+            "upazilla_id": "10",
+            "name": "Battali",
+            "bn_name": "বটতলী",
+            "url": "battaliup.comilla.gov.bd"
         }
     ],
     "11": [
@@ -3540,6 +3491,13 @@
             "name": "Koroia",
             "bn_name": "কড়ইয়া",
             "url": "koroiaup.chandpur.gov.bd"
+        },
+        {
+            "id": "4551",
+            "upazilla_id": "53",
+            "name": "Palakhal Model",
+            "bn_name": "পালাখাল মডেল",
+            "url": "palakhalmodelup.chandpur.gov.bd"
         }
     ],
     "54": [
@@ -4088,55 +4046,6 @@
             "url": "bangakhaup.lakshmipur.gov.bd"
         },
         {
-            "id": "568",
-            "upazilla_id": "60",
-            "name": "Dattapara",
-            "bn_name": "দত্তপাড়া",
-            "url": "dattaparaup.lakshmipur.gov.bd"
-        },
-        {
-            "id": "569",
-            "upazilla_id": "60",
-            "name": "Basikpur",
-            "bn_name": "বশিকপুর",
-            "url": "basikpurup.lakshmipur.gov.bd"
-        },
-        {
-            "id": "570",
-            "upazilla_id": "60",
-            "name": "Chandrogonj",
-            "bn_name": "চন্দ্রগঞ্জ",
-            "url": "chandrogonjup.lakshmipur.gov.bd"
-        },
-        {
-            "id": "571",
-            "upazilla_id": "60",
-            "name": "Nourthjoypur",
-            "bn_name": "উত্তর জয়পুর",
-            "url": "nourthjoypurup.lakshmipur.gov.bd"
-        },
-        {
-            "id": "572",
-            "upazilla_id": "60",
-            "name": "Hazirpara",
-            "bn_name": "হাজিরপাড়া",
-            "url": "hazirparaup.lakshmipur.gov.bd"
-        },
-        {
-            "id": "573",
-            "upazilla_id": "60",
-            "name": "Charshahi",
-            "bn_name": "চরশাহী",
-            "url": "charshahiup.lakshmipur.gov.bd"
-        },
-        {
-            "id": "574",
-            "upazilla_id": "60",
-            "name": "Digli",
-            "bn_name": "দিঘলী",
-            "url": "digliup.lakshmipur.gov.bd"
-        },
-        {
             "id": "575",
             "upazilla_id": "60",
             "name": "Laharkandi",
@@ -4149,13 +4058,6 @@
             "name": "Vobanigonj",
             "bn_name": "ভবানীগঞ্জ",
             "url": "vobanigonjup.lakshmipur.gov.bd"
-        },
-        {
-            "id": "577",
-            "upazilla_id": "60",
-            "name": "Kusakhali",
-            "bn_name": "কুশাখালী",
-            "url": "kusakhaliup.lakshmipur.gov.bd"
         },
         {
             "id": "578",
@@ -4616,6 +4518,13 @@
             "name": "Bhatiari",
             "bn_name": "ভাটিয়ারী",
             "url": "bhatiariup.chittagong.gov.bd"
+        },
+        {
+            "id": "4556",
+            "upazilla_id": "66",
+            "name": "Syedpur",
+            "bn_name": "সৈয়দপুর",
+            "url": "syedpurup.chattogram.gov.bd"
         }
     ],
     "67": [
@@ -5599,41 +5508,6 @@
             "url": "dharmapurup.chittagong.gov.bd"
         },
         {
-            "id": "779",
-            "upazilla_id": "77",
-            "name": "Baganbazar",
-            "bn_name": "বাগান বাজার",
-            "url": "baganbazarup.chittagong.gov.bd"
-        },
-        {
-            "id": "780",
-            "upazilla_id": "77",
-            "name": "Dantmara",
-            "bn_name": "দাঁতমারা",
-            "url": "dantmaraup.chittagong.gov.bd"
-        },
-        {
-            "id": "781",
-            "upazilla_id": "77",
-            "name": "Narayanhat",
-            "bn_name": "নারায়নহাট",
-            "url": "narayanhatup.chittagong.gov.bd"
-        },
-        {
-            "id": "782",
-            "upazilla_id": "77",
-            "name": "Bhujpur",
-            "bn_name": "ভূজপুর",
-            "url": "bhujpurup.chittagong.gov.bd"
-        },
-        {
-            "id": "783",
-            "upazilla_id": "77",
-            "name": "Harualchari",
-            "bn_name": "হারুয়ালছড়ি",
-            "url": "harualchariup.chittagong.gov.bd"
-        },
-        {
             "id": "784",
             "upazilla_id": "77",
             "name": "Paindong",
@@ -5653,13 +5527,6 @@
             "name": "Sunderpur",
             "bn_name": "সুনদরপুর",
             "url": "sunderpurup.chittagong.gov.bd"
-        },
-        {
-            "id": "787",
-            "upazilla_id": "77",
-            "name": "Suabil",
-            "bn_name": "সুয়াবিল",
-            "url": "Suabilup.chittagong.gov.bd"
         },
         {
             "id": "788",
@@ -5857,41 +5724,6 @@
     ],
     "80": [
         {
-            "id": "815",
-            "upazilla_id": "80",
-            "name": "Islamabad",
-            "bn_name": "ইসলামাবাদ",
-            "url": "islamabadup.coxsbazar.gov.bd"
-        },
-        {
-            "id": "816",
-            "upazilla_id": "80",
-            "name": "Islampur",
-            "bn_name": "ইসলামপুর",
-            "url": "islampurup.coxsbazar.gov.bd"
-        },
-        {
-            "id": "817",
-            "upazilla_id": "80",
-            "name": "Pokkhali",
-            "bn_name": "পোকখালী",
-            "url": "pokkhaliup.coxsbazar.gov.bd"
-        },
-        {
-            "id": "818",
-            "upazilla_id": "80",
-            "name": "Eidgaon",
-            "bn_name": "ঈদগাঁও",
-            "url": "eidgaonup.coxsbazar.gov.bd"
-        },
-        {
-            "id": "819",
-            "upazilla_id": "80",
-            "name": "Jalalabad",
-            "bn_name": "জালালাবাদ",
-            "url": "jalalabadup.coxsbazar.gov.bd"
-        },
-        {
             "id": "820",
             "upazilla_id": "80",
             "name": "Chowfaldandi",
@@ -5943,13 +5775,6 @@
             "url": "kaiarbilup.coxsbazar.gov.bd"
         },
         {
-            "id": "827",
-            "upazilla_id": "81",
-            "name": "Konakhali",
-            "bn_name": "কোনাখালী",
-            "url": "konakhaliup.coxsbazar.gov.bd"
-        },
-        {
             "id": "828",
             "upazilla_id": "81",
             "name": "Khuntakhali",
@@ -5964,32 +5789,11 @@
             "url": "chiringaup.coxsbazar.gov.bd"
         },
         {
-            "id": "830",
-            "upazilla_id": "81",
-            "name": "Demusia",
-            "bn_name": "ঢেমুশিয়া",
-            "url": "demusiaup.coxsbazar.gov.bd"
-        },
-        {
             "id": "831",
             "upazilla_id": "81",
             "name": "Dulahazara",
             "bn_name": "ডুলাহাজারা",
             "url": "dulahazaraup.coxsbazar.gov.bd"
-        },
-        {
-            "id": "832",
-            "upazilla_id": "81",
-            "name": "Paschim Bara Bheola",
-            "bn_name": "পশ্চিম বড় ভেওলা",
-            "url": "paschimbarabheolaup.coxsbazar.gov.bd"
-        },
-        {
-            "id": "833",
-            "upazilla_id": "81",
-            "name": "Badarkhali",
-            "bn_name": "বদরখালী",
-            "url": "badarkhaliup.coxsbazar.gov.bd"
         },
         {
             "id": "834",
@@ -6004,20 +5808,6 @@
             "name": "Baraitali",
             "bn_name": "বড়ইতলী",
             "url": "baraitaliup.coxsbazar.gov.bd"
-        },
-        {
-            "id": "836",
-            "upazilla_id": "81",
-            "name": "Bheola Manik Char",
-            "bn_name": "ভেওলা মানিক চর",
-            "url": "bheolamanikcharup.coxsbazar.gov.bd"
-        },
-        {
-            "id": "837",
-            "upazilla_id": "81",
-            "name": "Saharbil",
-            "bn_name": "শাহারবিল",
-            "url": "saharbilup.coxsbazar.gov.bd"
         },
         {
             "id": "838",
@@ -6673,6 +6463,20 @@
             "name": "Chwekhyong",
             "bn_name": "চৈক্ষ্যং",
             "url": "chwekhyongup.bandarban.gov.bd"
+        },
+        {
+            "id": "4550",
+            "upazilla_id": "98",
+            "name": "Nayapara",
+            "bn_name": "নয়াপাড়া",
+            "url": "nayaparaup.bandarban.gov.bd"
+        },
+        {
+            "id": "4553",
+            "upazilla_id": "98",
+            "name": "Kurukpata",
+            "bn_name": "কুরকপাতা",
+            "url": "kurukpataup.bandarban.gov.bd"
         }
     ],
     "99": [
@@ -8594,6 +8398,13 @@
             "name": "Nasipur",
             "bn_name": "নশিপুর",
             "url": "nasipurup.bogra.gov.bd"
+        },
+        {
+            "id": "4549",
+            "upazilla_id": "131",
+            "name": "Sukhanpukur",
+            "bn_name": "সুখানপুকুর",
+            "url": "sukhanpukurup.bogura.gov.bd"
         }
     ],
     "132": [
@@ -8670,13 +8481,6 @@
     ],
     "133": [
         {
-            "id": "1202",
-            "upazilla_id": "133",
-            "name": "Moidanhatta",
-            "bn_name": "ময়দানহাট্টা",
-            "url": "moidanhattaup.bogra.gov.bd"
-        },
-        {
             "id": "1203",
             "upazilla_id": "133",
             "name": "Kichok",
@@ -8724,27 +8528,6 @@
             "name": "Shibganj",
             "bn_name": "শিবগঞ্জ",
             "url": "shibganjup.bogra.gov.bd"
-        },
-        {
-            "id": "1210",
-            "upazilla_id": "133",
-            "name": "Deuly",
-            "bn_name": "দেউলি",
-            "url": "deulyup.bogra.gov.bd"
-        },
-        {
-            "id": "1211",
-            "upazilla_id": "133",
-            "name": "Sayedpur",
-            "bn_name": "সৈয়দপুর",
-            "url": "sayedpurup.bogra.gov.bd"
-        },
-        {
-            "id": "1212",
-            "upazilla_id": "133",
-            "name": "Mokamtala",
-            "bn_name": "মোকামতলা",
-            "url": "mokamtalaup.bogra.gov.bd"
         },
         {
             "id": "1213",
@@ -9037,6 +8820,13 @@
             "name": "Arani",
             "bn_name": "আড়ানী",
             "url": "araniup.rajshahi.gov.bd"
+        },
+        {
+            "id": "4545",
+            "upazilla_id": "139",
+            "name": "Chakrajapur",
+            "bn_name": "চকরাজাপুর",
+            "url": "chakrajapurup.rajshahi.gov.bd"
         }
     ],
     "140": [
@@ -11384,6 +11174,20 @@
             "name": "Keshabpur",
             "bn_name": "কেশবপুর",
             "url": "keshabpurup6.jessore.gov.bd"
+        },
+        {
+            "id": "4548",
+            "upazilla_id": "176",
+            "name": "Hasanpur",
+            "bn_name": "হাসানপুর",
+            "url": "hasanpurup.jashore.gov.bd"
+        },
+        {
+            "id": "4555",
+            "upazilla_id": "176",
+            "name": "Satbaria",
+            "bn_name": "সাতবাড়িয়া",
+            "url": "satbariaup.jashore.gov.bd"
         }
     ],
     "177": [
@@ -12592,6 +12396,13 @@
             "name": "Padmabila",
             "bn_name": "পদ্মবিলা",
             "url": "padmabila.chuadanga.gov.bd"
+        },
+        {
+            "id": "4554",
+            "upazilla_id": "192",
+            "name": "Makhaldanga",
+            "bn_name": "মাখালডাঙ্গা",
+            "url": "makhaldangaup.chuadanga.gov.bd"
         }
     ],
     "193": [
@@ -12794,6 +12605,13 @@
             "name": "Hasadah",
             "bn_name": "হাসাদাহ",
             "url": "hasadahup.chuadanga.gov.bd"
+        },
+        {
+            "id": "4552",
+            "upazilla_id": "195",
+            "name": "KDK",
+            "bn_name": "কেডিকে",
+            "url": "kdkup.chuadanga.gov.bd"
         }
     ],
     "196": [
@@ -17907,6 +17725,13 @@
             "name": "West Amura",
             "bn_name": "পশ্চিম আমুরা",
             "url": "westamuraup.sylhet.gov.bd"
+        },
+        {
+            "id": "4558",
+            "upazilla_id": "277",
+            "name": "Bagha",
+            "bn_name": "বাঘা",
+            "url": "baghaup.sylhet.gov.bd"
         }
     ],
     "278": [
@@ -19274,20 +19099,6 @@
             "url": "rajiuraup.habiganj.gov.bd"
         },
         {
-            "id": "2670",
-            "upazilla_id": "298",
-            "name": "Nurpur",
-            "bn_name": "নুরপুর",
-            "url": "nurpurup.habiganj.gov.bd"
-        },
-        {
-            "id": "2671",
-            "upazilla_id": "298",
-            "name": "Shayestaganj",
-            "bn_name": "শায়েস্তাগঞ্জ",
-            "url": "shayestaganjup.habiganj.gov.bd"
-        },
-        {
             "id": "2672",
             "upazilla_id": "298",
             "name": "Nijampur",
@@ -19444,6 +19255,13 @@
             "name": "Mohonpur",
             "bn_name": "মোহনপুর",
             "url": "mohonpurup.sunamganj.gov.bd"
+        },
+        {
+            "id": "4557",
+            "upazilla_id": "300",
+            "name": "Kurbannagar",
+            "bn_name": "কুরবান নগর",
+            "url": "kurbannagarup.sunamganj.gov.bd"
         }
     ],
     "301": [
@@ -19809,34 +19627,6 @@
         }
     ],
     "307": [
-        {
-            "id": "2744",
-            "upazilla_id": "307",
-            "name": "Bongshikunda North",
-            "bn_name": "বংশীকুন্ডা উত্তর",
-            "url": "bongshikundanorthup.sunamganj.gov.bd"
-        },
-        {
-            "id": "2745",
-            "upazilla_id": "307",
-            "name": "Bongshikunda South",
-            "bn_name": "বংশীকুন্ডা দক্ষিণ",
-            "url": "bongshikundasouthup.sunamganj.gov.bd"
-        },
-        {
-            "id": "2746",
-            "upazilla_id": "307",
-            "name": "Chamordani",
-            "bn_name": "চামরদানী",
-            "url": "chamordaniup.sunamganj.gov.bd"
-        },
-        {
-            "id": "2747",
-            "upazilla_id": "307",
-            "name": "Madhyanagar",
-            "bn_name": "মধ্যনগর",
-            "url": "madhyanagarup.sunamganj.gov.bd"
-        },
         {
             "id": "2748",
             "upazilla_id": "307",
@@ -20447,6 +20237,13 @@
             "name": "Marjal",
             "bn_name": "মরজাল",
             "url": "marjal2up.narsingdi.gov.bd"
+        },
+        {
+            "id": "4567",
+            "upazilla_id": "315",
+            "name": "Radhanagar",
+            "bn_name": "রাধানগর",
+            "url": "radhanagarup.narsingdi.gov.bd"
         }
     ],
     "316": [
@@ -20765,6 +20562,13 @@
             "name": "Pubail",
             "bn_name": "পূবাইল",
             "url": "pubailup.gazipur.gov.bd"
+        },
+        {
+            "id": "4563",
+            "upazilla_id": "320",
+            "name": "Pirujali",
+            "bn_name": "পিরুজালী",
+            "url": "pirujaliup.gazipur.gov.bd"
         }
     ],
     "321": [
@@ -20995,6 +20799,13 @@
             "name": "Nashason",
             "bn_name": "নশাসন",
             "url": "nashasonup.shariatpur.gov.bd"
+        },
+        {
+            "id": "4568",
+            "upazilla_id": "323",
+            "name": "Chamta",
+            "bn_name": "চামটা",
+            "url": "chamtaup.shariatpur.gov.bd"
         }
     ],
     "324": [
@@ -21436,6 +21247,13 @@
             "name": "Enayetnagor",
             "bn_name": "এনায়েত নগর",
             "url": "enayetnagorup.narayanganj.gov.bd"
+        },
+        {
+            "id": "4566",
+            "upazilla_id": "330",
+            "name": "Fatullah",
+            "bn_name": "ফতুল্লা",
+            "url": "fatullahup.narayanganj.gov.bd"
         }
     ],
     "331": [
@@ -22123,6 +21941,13 @@
             "name": "Baharatoil",
             "bn_name": "বহেড়াতৈল",
             "url": "baharatoilup.tangail.gov.bd"
+        },
+        {
+            "id": "4546",
+            "upazilla_id": "341",
+            "name": "Bara Chaona",
+            "bn_name": "বড় চওনা",
+            "url": "barachaonaup.tangail.gov.bd"
         }
     ],
     "342": [
@@ -24536,6 +24361,20 @@
             "name": "Dighirpar",
             "bn_name": "দিঘীরপাড়",
             "url": "dighirparup.munshiganj.gov.bd"
+        },
+        {
+            "id": "4564",
+            "upazilla_id": "375",
+            "name": "Arial",
+            "bn_name": "আড়িয়ল",
+            "url": "arialup.munshiganj.gov.bd"
+        },
+        {
+            "id": "4565",
+            "upazilla_id": "375",
+            "name": "Baligaon",
+            "bn_name": "বালিগাঁও",
+            "url": "baligaonup.munshiganj.gov.bd"
         }
     ],
     "376": [
@@ -25100,13 +24939,6 @@
             "url": "alinagarup.madaripur.gov.bd"
         },
         {
-            "id": "3478",
-            "upazilla_id": "383",
-            "name": "Baligram",
-            "bn_name": "বালীগ্রাম",
-            "url": "baligramup.madaripur.gov.bd"
-        },
-        {
             "id": "3479",
             "upazilla_id": "383",
             "name": "Basgari",
@@ -25121,25 +24953,11 @@
             "url": "chardoulatkhanup.madaripur.gov.bd"
         },
         {
-            "id": "3481",
-            "upazilla_id": "383",
-            "name": "Dashar",
-            "bn_name": "ডাসার",
-            "url": "dasharup.madaripur.gov.bd"
-        },
-        {
             "id": "3482",
             "upazilla_id": "383",
             "name": "Enayetnagor",
             "bn_name": "এনায়েতনগর",
             "url": "enayetnagorup.madaripur.gov.bd"
-        },
-        {
-            "id": "3483",
-            "upazilla_id": "383",
-            "name": "Gopalpur",
-            "bn_name": "গোপালপুর",
-            "url": "gopalpurup.madaripur.gov.bd"
         },
         {
             "id": "3484",
@@ -25149,25 +24967,11 @@
             "url": "koyariaup.madaripur.gov.bd"
         },
         {
-            "id": "3485",
-            "upazilla_id": "383",
-            "name": "Kazibakai",
-            "bn_name": "কাজীবাকাই",
-            "url": "kazibakaiup.madaripur.gov.bd"
-        },
-        {
             "id": "3486",
             "upazilla_id": "383",
             "name": "Laxmipur",
             "bn_name": "লক্ষীপুর",
             "url": "laxmipurup.madaripur.gov.bd"
-        },
-        {
-            "id": "3487",
-            "upazilla_id": "383",
-            "name": "Nabogram",
-            "bn_name": "নবগ্রাম",
-            "url": "nabogramup.madaripur.gov.bd"
         },
         {
             "id": "3488",
@@ -26260,6 +26064,20 @@
             "name": "Kamarkhali",
             "bn_name": "কামারখালী",
             "url": "kamarkhaliup.faridpur.gov.bd"
+        },
+        {
+            "id": "4561",
+            "upazilla_id": "397",
+            "name": "Arpara",
+            "bn_name": "আড়পাড়া",
+            "url": "arparaup.faridpur.gov.bd"
+        },
+        {
+            "id": "4562",
+            "upazilla_id": "397",
+            "name": "Korakdi",
+            "bn_name": "কোরকদি",
+            "url": "korakdi.faridpur.gov.bd"
         }
     ],
     "398": [
@@ -28725,46 +28543,11 @@
     ],
     "435": [
         {
-            "id": "3981",
-            "upazilla_id": "435",
-            "name": "Ruhea",
-            "bn_name": "রুহিয়া",
-            "url": "ruheaup.thakurgaon.gov.bd"
-        },
-        {
-            "id": "3982",
-            "upazilla_id": "435",
-            "name": "Akhanagar",
-            "bn_name": "আখানগর",
-            "url": "akhanagarup.thakurgaon.gov.bd"
-        },
-        {
             "id": "3983",
             "upazilla_id": "435",
             "name": "Ahcha",
             "bn_name": "আকচা",
             "url": "ahchaup.thakurgaon.gov.bd"
-        },
-        {
-            "id": "3984",
-            "upazilla_id": "435",
-            "name": "Baragaon",
-            "bn_name": "বড়গাঁও",
-            "url": "baragaonup.thakurgaon.gov.bd"
-        },
-        {
-            "id": "3985",
-            "upazilla_id": "435",
-            "name": "Balia",
-            "bn_name": "বালিয়া",
-            "url": "baliaup.thakurgaon.gov.bd"
-        },
-        {
-            "id": "3986",
-            "upazilla_id": "435",
-            "name": "Auliapur",
-            "bn_name": "আউলিয়াপুর",
-            "url": "auliapurup.thakurgaon.gov.bd"
         },
         {
             "id": "3987",
@@ -28816,20 +28599,6 @@
             "url": "gareyaup.thakurgaon.gov.bd"
         },
         {
-            "id": "3994",
-            "upazilla_id": "435",
-            "name": "Rajagaon",
-            "bn_name": "রাজাগাঁও",
-            "url": "rajagaonup.thakurgaon.gov.bd"
-        },
-        {
-            "id": "3995",
-            "upazilla_id": "435",
-            "name": "Debipur",
-            "bn_name": "দেবীপুর",
-            "url": "debipurup.thakurgaon.gov.bd"
-        },
-        {
             "id": "3996",
             "upazilla_id": "435",
             "name": "Nargun",
@@ -28844,32 +28613,11 @@
             "url": "jagannathpurup.thakurgaon.gov.bd"
         },
         {
-            "id": "3998",
-            "upazilla_id": "435",
-            "name": "Sukhanpukhari",
-            "bn_name": "শুখানপুকুরী",
-            "url": "sukhanpukhariup.thakurgaon.gov.bd"
-        },
-        {
             "id": "3999",
             "upazilla_id": "435",
             "name": "Begunbari",
             "bn_name": "বেগুনবাড়ী",
             "url": "begunbariup.thakurgaon.gov.bd"
-        },
-        {
-            "id": "4000",
-            "upazilla_id": "435",
-            "name": "Ruhia Pashchim",
-            "bn_name": "রুহিয়া পশ্চিম",
-            "url": "ruhiapashchimup.thakurgaon.gov.bd"
-        },
-        {
-            "id": "4001",
-            "upazilla_id": "435",
-            "name": "Dholarhat",
-            "bn_name": "ঢোলারহাট",
-            "url": "dholarhatup.thakurgaon.gov.bd"
         }
     ],
     "436": [
@@ -31338,20 +31086,6 @@
             "url": "raonaup.mymensingh.gov.bd"
         },
         {
-            "id": "4354",
-            "upazilla_id": "471",
-            "name": "Longair",
-            "bn_name": "লংগাইর",
-            "url": "longairup.mymensingh.gov.bd"
-        },
-        {
-            "id": "4355",
-            "upazilla_id": "471",
-            "name": "Paithol",
-            "bn_name": "পাইথল",
-            "url": "paitholup.mymensingh.gov.bd"
-        },
-        {
             "id": "4356",
             "upazilla_id": "471",
             "name": "Gafargaon",
@@ -31364,48 +31098,6 @@
             "name": "Josora",
             "bn_name": "যশরা",
             "url": "josoraup.mymensingh.gov.bd"
-        },
-        {
-            "id": "4358",
-            "upazilla_id": "471",
-            "name": "Moshakhali",
-            "bn_name": "মশাখালী",
-            "url": "moshakhaliup.mymensingh.gov.bd"
-        },
-        {
-            "id": "4359",
-            "upazilla_id": "471",
-            "name": "Panchbagh",
-            "bn_name": "পাঁচবাগ",
-            "url": "panchbaghup.mymensingh.gov.bd"
-        },
-        {
-            "id": "4360",
-            "upazilla_id": "471",
-            "name": "Usthi",
-            "bn_name": "উস্থি",
-            "url": "usthiup.mymensingh.gov.bd"
-        },
-        {
-            "id": "4361",
-            "upazilla_id": "471",
-            "name": "Dotterbazar",
-            "bn_name": "দত্তেরবাজার",
-            "url": "dotterbazarup.mymensingh.gov.bd"
-        },
-        {
-            "id": "4362",
-            "upazilla_id": "471",
-            "name": "Niguari",
-            "bn_name": "নিগুয়ারী",
-            "url": "niguariup.mymensingh.gov.bd"
-        },
-        {
-            "id": "4363",
-            "upazilla_id": "471",
-            "name": "Tangabo",
-            "bn_name": "টাংগাব",
-            "url": "tangaboup.mymensingh.gov.bd"
         }
     ],
     "472": [
@@ -32755,6 +32447,534 @@
             "name": "Kaliara Babragati",
             "bn_name": "কালিয়ারা গাবরাগাতি",
             "url": "kaliaragabragatiup.netrokona.gov.bd"
+        }
+    ],
+    "492": [
+        {
+            "id": "815",
+            "upazilla_id": "492",
+            "name": "Islamabad",
+            "bn_name": "ইসলামাবাদ",
+            "url": "islamabadup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "816",
+            "upazilla_id": "492",
+            "name": "Islampur",
+            "bn_name": "ইসলামপুর",
+            "url": "islampurup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "817",
+            "upazilla_id": "492",
+            "name": "Pokkhali",
+            "bn_name": "পোকখালী",
+            "url": "pokkhaliup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "818",
+            "upazilla_id": "492",
+            "name": "Eidgaon",
+            "bn_name": "ঈদগাঁও",
+            "url": "eidgaonup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "819",
+            "upazilla_id": "492",
+            "name": "Jalalabad",
+            "bn_name": "জালালাবাদ",
+            "url": "jalalabadup.coxsbazar.gov.bd"
+        }
+    ],
+    "493": [
+        {
+            "id": "2744",
+            "upazilla_id": "493",
+            "name": "Bongshikunda North",
+            "bn_name": "বংশীকুন্ডা উত্তর",
+            "url": "bongshikundanorthup.sunamganj.gov.bd"
+        },
+        {
+            "id": "2745",
+            "upazilla_id": "493",
+            "name": "Bongshikunda South",
+            "bn_name": "বংশীকুন্ডা দক্ষিণ",
+            "url": "bongshikundasouthup.sunamganj.gov.bd"
+        },
+        {
+            "id": "2746",
+            "upazilla_id": "493",
+            "name": "Chamordani",
+            "bn_name": "চামরদানী",
+            "url": "chamordaniup.sunamganj.gov.bd"
+        },
+        {
+            "id": "2747",
+            "upazilla_id": "493",
+            "name": "Madhyanagar",
+            "bn_name": "মধ্যনগর",
+            "url": "madhyanagarup.sunamganj.gov.bd"
+        }
+    ],
+    "494": [
+        {
+            "id": "3478",
+            "upazilla_id": "494",
+            "name": "Baligram",
+            "bn_name": "বালীগ্রাম",
+            "url": "baligramup.madaripur.gov.bd"
+        },
+        {
+            "id": "3481",
+            "upazilla_id": "494",
+            "name": "Dashar",
+            "bn_name": "ডাসার",
+            "url": "dasharup.madaripur.gov.bd"
+        },
+        {
+            "id": "3483",
+            "upazilla_id": "494",
+            "name": "Gopalpur",
+            "bn_name": "গোপালপুর",
+            "url": "gopalpurup.madaripur.gov.bd"
+        },
+        {
+            "id": "3485",
+            "upazilla_id": "494",
+            "name": "Kazibakai",
+            "bn_name": "কাজীবাকাই",
+            "url": "kazibakaiup.madaripur.gov.bd"
+        },
+        {
+            "id": "3487",
+            "upazilla_id": "494",
+            "name": "Nabogram",
+            "bn_name": "নবগ্রাম",
+            "url": "nabogramup.madaripur.gov.bd"
+        }
+    ],
+    "495": [
+        {
+            "id": "1202",
+            "upazilla_id": "495",
+            "name": "Moidanhatta",
+            "bn_name": "ময়দানহাট্টা",
+            "url": "moidanhattaup.bogra.gov.bd"
+        },
+        {
+            "id": "1210",
+            "upazilla_id": "495",
+            "name": "Deuly",
+            "bn_name": "দেউলি",
+            "url": "deulyup.bogra.gov.bd"
+        },
+        {
+            "id": "1211",
+            "upazilla_id": "495",
+            "name": "Sayedpur",
+            "bn_name": "সৈয়দপুর",
+            "url": "sayedpurup.bogra.gov.bd"
+        },
+        {
+            "id": "1212",
+            "upazilla_id": "495",
+            "name": "Mokamtala",
+            "bn_name": "মোকামতলা",
+            "url": "mokamtalaup.bogra.gov.bd"
+        }
+    ],
+    "496": [
+        {
+            "id": "827",
+            "upazilla_id": "496",
+            "name": "Konakhali",
+            "bn_name": "কোনাখালী",
+            "url": "konakhaliup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "830",
+            "upazilla_id": "496",
+            "name": "Demusia",
+            "bn_name": "ঢেমুশিয়া",
+            "url": "demusiaup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "832",
+            "upazilla_id": "496",
+            "name": "Paschim Bara Bheola",
+            "bn_name": "পশ্চিম বড় ভেওলা",
+            "url": "paschimbarabheolaup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "833",
+            "upazilla_id": "496",
+            "name": "Badarkhali",
+            "bn_name": "বদরখালী",
+            "url": "badarkhaliup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "836",
+            "upazilla_id": "496",
+            "name": "Bheola Manik Char",
+            "bn_name": "ভেওলা মানিক চর",
+            "url": "bheolamanikcharup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "837",
+            "upazilla_id": "496",
+            "name": "Saharbil",
+            "bn_name": "শাহারবিল",
+            "url": "saharbilup.coxsbazar.gov.bd"
+        },
+        {
+            "id": "4541",
+            "upazilla_id": "496",
+            "name": "Purba Bara Bheola",
+            "bn_name": "পূর্ব বড় ভেওলা",
+            "url": "purbabarabheolaup.coxsbazar.gov.bd"
+        }
+    ],
+    "497": [
+        {
+            "id": "3981",
+            "upazilla_id": "497",
+            "name": "Ruhea",
+            "bn_name": "রুহিয়া",
+            "url": "ruheaup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "3982",
+            "upazilla_id": "497",
+            "name": "Akhanagar",
+            "bn_name": "আখানগর",
+            "url": "akhanagarup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "3994",
+            "upazilla_id": "497",
+            "name": "Rajagaon",
+            "bn_name": "রাজাগাঁও",
+            "url": "rajagaonup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "4000",
+            "upazilla_id": "497",
+            "name": "Ruhia Pashchim",
+            "bn_name": "রুহিয়া পশ্চিম",
+            "url": "ruhiapashchimup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "4001",
+            "upazilla_id": "497",
+            "name": "Dholarhat",
+            "bn_name": "ঢোলারহাট",
+            "url": "dholarhatup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "4542",
+            "upazilla_id": "497",
+            "name": "Senua",
+            "bn_name": "সেনুয়া",
+            "url": "senuaup.thakurgaon.gov.bd"
+        }
+    ],
+    "498": [
+        {
+            "id": "3984",
+            "upazilla_id": "498",
+            "name": "Baragaon",
+            "bn_name": "বড়গাঁও",
+            "url": "baragaonup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "3985",
+            "upazilla_id": "498",
+            "name": "Balia",
+            "bn_name": "বালিয়া",
+            "url": "baliaup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "3986",
+            "upazilla_id": "498",
+            "name": "Auliapur",
+            "bn_name": "আউলিয়াপুর",
+            "url": "auliapurup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "3995",
+            "upazilla_id": "498",
+            "name": "Debipur",
+            "bn_name": "দেবীপুর",
+            "url": "debipurup.thakurgaon.gov.bd"
+        },
+        {
+            "id": "3998",
+            "upazilla_id": "498",
+            "name": "Sukhanpukhari",
+            "bn_name": "শুখানপুকুরী",
+            "url": "sukhanpukhariup.thakurgaon.gov.bd"
+        }
+    ],
+    "499": [
+        {
+            "id": "568",
+            "upazilla_id": "499",
+            "name": "Dattapara",
+            "bn_name": "দত্তপাড়া",
+            "url": "dattaparaup.lakshmipur.gov.bd"
+        },
+        {
+            "id": "569",
+            "upazilla_id": "499",
+            "name": "Basikpur",
+            "bn_name": "বশিকপুর",
+            "url": "basikpurup.lakshmipur.gov.bd"
+        },
+        {
+            "id": "570",
+            "upazilla_id": "499",
+            "name": "Chandrogonj",
+            "bn_name": "চন্দ্রগঞ্জ",
+            "url": "chandrogonjup.lakshmipur.gov.bd"
+        },
+        {
+            "id": "571",
+            "upazilla_id": "499",
+            "name": "Nourthjoypur",
+            "bn_name": "উত্তর জয়পুর",
+            "url": "nourthjoypurup.lakshmipur.gov.bd"
+        },
+        {
+            "id": "572",
+            "upazilla_id": "499",
+            "name": "Hazirpara",
+            "bn_name": "হাজিরপাড়া",
+            "url": "hazirparaup.lakshmipur.gov.bd"
+        },
+        {
+            "id": "573",
+            "upazilla_id": "499",
+            "name": "Charshahi",
+            "bn_name": "চরশাহী",
+            "url": "charshahiup.lakshmipur.gov.bd"
+        },
+        {
+            "id": "574",
+            "upazilla_id": "499",
+            "name": "Digli",
+            "bn_name": "দিঘলী",
+            "url": "digliup.lakshmipur.gov.bd"
+        },
+        {
+            "id": "577",
+            "upazilla_id": "499",
+            "name": "Kusakhali",
+            "bn_name": "কুশাখালী",
+            "url": "kusakhaliup.lakshmipur.gov.bd"
+        },
+        {
+            "id": "4543",
+            "upazilla_id": "499",
+            "name": "Mandari",
+            "bn_name": "মান্দারী",
+            "url": "mandariup.lakshmipur.gov.bd"
+        }
+    ],
+    "500": [
+        {
+            "id": "95",
+            "upazilla_id": "500",
+            "name": "Sreekil",
+            "bn_name": "শ্রীকাইল",
+            "url": "sreekilup.comilla.gov.bd"
+        },
+        {
+            "id": "96",
+            "upazilla_id": "500",
+            "name": "Akubpur",
+            "bn_name": "আকুবপুর",
+            "url": "akubpurup.comilla.gov.bd"
+        },
+        {
+            "id": "97",
+            "upazilla_id": "500",
+            "name": "Andicot",
+            "bn_name": "আন্দিকোট",
+            "url": "andicotup.comilla.gov.bd"
+        },
+        {
+            "id": "98",
+            "upazilla_id": "500",
+            "name": "Purbadair (East)",
+            "bn_name": "পুর্বধৈইর (পুর্ব)",
+            "url": "purbadaireastup.comilla.gov.bd"
+        },
+        {
+            "id": "99",
+            "upazilla_id": "500",
+            "name": "Purbadair (West)",
+            "bn_name": "পুর্বধৈইর (পশ্চিম)",
+            "url": "purbadairwestup.comilla.gov.bd"
+        },
+        {
+            "id": "100",
+            "upazilla_id": "500",
+            "name": "Bangara (East)",
+            "bn_name": "বাঙ্গরা (পূর্ব)",
+            "url": "bangaraeastup.comilla.gov.bd"
+        },
+        {
+            "id": "101",
+            "upazilla_id": "500",
+            "name": "Bangara (West)",
+            "bn_name": "বাঙ্গরা (পশ্চিম)",
+            "url": "bangarawestup.comilla.gov.bd"
+        },
+        {
+            "id": "102",
+            "upazilla_id": "500",
+            "name": "Chapitala",
+            "bn_name": "চাপিতলা",
+            "url": "chapitalaup.comilla.gov.bd"
+        },
+        {
+            "id": "105",
+            "upazilla_id": "500",
+            "name": "Ramachandrapur (North)",
+            "bn_name": "রামচন্দ্রপুর (উত্তর)",
+            "url": "ramachandrapurnorthup.comilla.gov.bd"
+        },
+        {
+            "id": "116",
+            "upazilla_id": "500",
+            "name": "Tanki",
+            "bn_name": "টনকী",
+            "url": "tankiup.comilla.gov.bd"
+        }
+    ],
+    "501": [
+        {
+            "id": "779",
+            "upazilla_id": "501",
+            "name": "Baganbazar",
+            "bn_name": "বাগান বাজার",
+            "url": "baganbazarup.chittagong.gov.bd"
+        },
+        {
+            "id": "780",
+            "upazilla_id": "501",
+            "name": "Dantmara",
+            "bn_name": "দাঁতমারা",
+            "url": "dantmaraup.chittagong.gov.bd"
+        },
+        {
+            "id": "781",
+            "upazilla_id": "501",
+            "name": "Narayanhat",
+            "bn_name": "নারায়নহাট",
+            "url": "narayanhatup.chittagong.gov.bd"
+        },
+        {
+            "id": "782",
+            "upazilla_id": "501",
+            "name": "Bhujpur",
+            "bn_name": "ভূজপুর",
+            "url": "bhujpurup.chittagong.gov.bd"
+        },
+        {
+            "id": "783",
+            "upazilla_id": "501",
+            "name": "Harualchari",
+            "bn_name": "হারুয়ালছড়ি",
+            "url": "harualchariup.chittagong.gov.bd"
+        },
+        {
+            "id": "787",
+            "upazilla_id": "501",
+            "name": "Suabil",
+            "bn_name": "সুয়াবিল",
+            "url": "Suabilup.chittagong.gov.bd"
+        }
+    ],
+    "502": [
+        {
+            "id": "2670",
+            "upazilla_id": "502",
+            "name": "Nurpur",
+            "bn_name": "নুরপুর",
+            "url": "nurpurup.habiganj.gov.bd"
+        },
+        {
+            "id": "2671",
+            "upazilla_id": "502",
+            "name": "Shayestaganj",
+            "bn_name": "শায়েস্তাগঞ্জ",
+            "url": "shayestaganjup.habiganj.gov.bd"
+        },
+        {
+            "id": "4544",
+            "upazilla_id": "502",
+            "name": "Brahmandura",
+            "bn_name": "ব্রাহ্মণডুরা",
+            "url": "brahmanduraup.habiganj.gov.bd"
+        }
+    ],
+    "503": [
+        {
+            "id": "4354",
+            "upazilla_id": "503",
+            "name": "Longair",
+            "bn_name": "লংগাইর",
+            "url": "longairup.mymensingh.gov.bd"
+        },
+        {
+            "id": "4355",
+            "upazilla_id": "503",
+            "name": "Paithol",
+            "bn_name": "পাইথল",
+            "url": "paitholup.mymensingh.gov.bd"
+        },
+        {
+            "id": "4358",
+            "upazilla_id": "503",
+            "name": "Moshakhali",
+            "bn_name": "মশাখালী",
+            "url": "moshakhaliup.mymensingh.gov.bd"
+        },
+        {
+            "id": "4359",
+            "upazilla_id": "503",
+            "name": "Panchbagh",
+            "bn_name": "পাঁচবাগ",
+            "url": "panchbaghup.mymensingh.gov.bd"
+        },
+        {
+            "id": "4360",
+            "upazilla_id": "503",
+            "name": "Usthi",
+            "bn_name": "উস্থি",
+            "url": "usthiup.mymensingh.gov.bd"
+        },
+        {
+            "id": "4361",
+            "upazilla_id": "503",
+            "name": "Dotterbazar",
+            "bn_name": "দত্তেরবাজার",
+            "url": "dotterbazarup.mymensingh.gov.bd"
+        },
+        {
+            "id": "4362",
+            "upazilla_id": "503",
+            "name": "Niguari",
+            "bn_name": "নিগুয়ারী",
+            "url": "niguariup.mymensingh.gov.bd"
+        },
+        {
+            "id": "4363",
+            "upazilla_id": "503",
+            "name": "Tangabo",
+            "bn_name": "টাংগাব",
+            "url": "tangaboup.mymensingh.gov.bd"
         }
     ]
 }
