@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2
+
+- Reconcile all 503 official upazilas and correct the Khetlal and Cumilla Sadar Dakshin government website links.
+
 ## 1.0.1
 
 - Sync the December 2026 audited dataset with bd-geo-info 5.3.2.
